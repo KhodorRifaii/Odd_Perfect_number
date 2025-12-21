@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/khodorrifaii/Documents/tokhbis projects/C language/odd_perfect",
+      "program": "/Users/khodorrifaii/Documents/tokhbis projects/C language/odd_perfect/build/Debug/outDebug"
+    }
+  ]
+}
